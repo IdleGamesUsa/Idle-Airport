@@ -1,10 +1,10 @@
 {
-  "build": 202611121300,
-  "sha256": "bdc982e2a3ceb6694895b91c85a3f1623476ebc8a57bff0d67ef24e4207d57c4",
-  "size": 2427049,
+  "build": 202611282007,
+  "sha256": "2d47a26e5a6c46f29dd7c8220d7d25b3ee2d02b0d87177a5d60efdbba7cd90e1",
+  "size": 2488377,
   "file": "game-v37-trains.html",
   "minVersionCode": 17,
   "bootSelector": "nav",
-  "generatedUtc": "2026-11-12T13:00:00Z",
-  "sig": "Cy5JigoMnVRNe7azpa/9qX1sITdlA9XGz/T/QwF/cqo8uRYOqwf1ATgYiJvxN4ysFD8JGDz8qd93m5dEIwQQZQ=="
+  "generatedUtc": "2026-11-29T01:07:48Z",
+  "sig": "byKpA0Dm7TMu2EpORjiKp+KOOV5J0FrI0FK/Iez8XIrTnArLeFTQxuPIbg4tT4tTwQs/W8PIAU3CtDf22aaReQ=="
 }
