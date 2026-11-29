@@ -340,6 +340,18 @@ body.cleanView #b3hud{display:none}
 #vSpace .epTi{position:absolute;top:4px;left:5px;font-size:9.5px;font-weight:800;color:#2a1a00;background:var(--epA);border-radius:4px;padding:1px 4px}
 #vSpace .epArt{height:66px;display:flex;align-items:center;justify-content:center;overflow:hidden}#vSpace .epArt svg{width:54px;height:54px}#vSpace .epArt img,#vSpace .epArt canvas{max-width:64px;max-height:64px;border-radius:8px}
 #vSpace .epSc b{display:block;font-size:11.5px;line-height:1.15;overflow-wrap:anywhere}#vSpace .epSc small{display:block;font-size:9.5px;color:#cbbcf5;margin-top:2px}
+#popup .epNg .epHero{position:relative;border-radius:14px;overflow:hidden;padding:11px 10px 10px;margin-bottom:8px;background:radial-gradient(120% 90% at 85% 0%,var(--epH1) 0%,var(--epH2) 45%,var(--epH3) 100%);border:1.5px solid #c9a24a;box-shadow:0 0 16px #f2a51633}
+#popup .epNg .epStars{position:absolute;inset:0;pointer-events:none;opacity:.8;background-image:radial-gradient(1.4px 1.4px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 120px 80px,#cfe,transparent),radial-gradient(1.2px 1.2px at 300px 20px,#fff,transparent),radial-gradient(1px 1px at 350px 110px,#fff,transparent),radial-gradient(1.3px 1.3px at 230px 140px,#ffe9a8,transparent),radial-gradient(1px 1px at 60px 170px,#fff,transparent)}
+#popup .epNg .epRib{position:relative;display:inline-block;background:linear-gradient(90deg,var(--epA),var(--epA2));color:#2a1a00;font-weight:800;font-size:11px;letter-spacing:.08em;padding:3px 9px;border-radius:5px}
+#popup .epNg .epHero h3{position:relative;margin:7px 0 2px;font-size:21px;line-height:1.1}#popup .epNg .epHero h3 em{font-style:normal;color:var(--epA)}
+#popup .epNg .epHero p{position:relative;margin:0 0 9px;font-size:12px;color:#d6d0f5}
+#popup .epNg .epShow{position:relative;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px}
+#popup .epNg .epSc{border-radius:11px;background:linear-gradient(180deg,#2a1d63,#151034);border:1px solid #6b55c9;padding:16px 4px 6px;text-align:center;position:relative;min-width:0}
+#popup .epNg .epSc.epBig{background:linear-gradient(180deg,#5a3a08,#2b1a05 70%);border:1.5px solid var(--epA);box-shadow:inset 0 0 14px #ffd45a44}
+#popup .epNg .epTi{position:absolute;top:4px;left:5px;font-size:9.5px;font-weight:800;color:#2a1a00;background:var(--epA);border-radius:4px;padding:1px 4px}
+#popup .epNg .epArt{height:66px;display:flex;align-items:center;justify-content:center;overflow:hidden}#popup .epNg .epArt svg{width:54px;height:54px}#popup .epNg .epArt img,#popup .epNg .epArt canvas{max-width:64px;max-height:64px;border-radius:8px}
+#popup .epNg .epSc b{display:block;font-size:11.5px;line-height:1.15;overflow-wrap:anywhere}#popup .epNg .epSc small{display:block;font-size:9.5px;color:#cbbcf5;margin-top:2px}
+#popup .epNg .epHero{margin-bottom:6px}#popup .epNg .epNgTx{font-size:14px;line-height:1.4;margin:8px 2px 4px}#popup .epNg .epNgTx b{color:var(--epA)}#popup .epNg .epNgPr{font-size:12.5px;color:#cbd6ea;margin:2px 2px 4px} /* Premium nudge popup (Nov 16 2026) */
 #vSpace .epBuy{position:relative;margin-top:9px;display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:12px;padding:9px 11px;background:linear-gradient(180deg,#ffe07a,var(--epA2));color:#2a1700;box-shadow:0 3px 0 #a86a00,0 0 14px #ffc84a66;text-align:left;font:inherit}
 #vSpace .epBuy .l{flex:1;min-width:0}#vSpace .epBuy b{display:block;font-size:16px}#vSpace .epBuy small{display:block;font-size:11px;opacity:.85;font-weight:400}#vSpace .epBuy .pr{flex:none;font-size:19px;font-weight:900;background:#2a1700;color:var(--epA);border-radius:9px;padding:5px 9px}
 #vSpace .epBuy.sm{margin:0}#vSpace .epBuy.sm b{font-size:14px}
@@ -495,7 +507,7 @@ header .hrow2{display:none!important}
 <div class="view hide" id="vRew"><section><h2>Daily login rewards</h2><div id="daily"></div></section><section><h2 id="msH">Milestones</h2><div id="milestones"></div></section></div>
 <div class="view hide" id="vRank"><section style="display:flex;align-items:center;gap:8px;margin-bottom:6px"><button class="alt" id="rkBack" type="button">‹ Back</button><b id="rkAreaT" style="font-size:18px">🏆 Ranks</b></section><section><a id="discordBtn" class="dbtn" href="https://discord.gg/gvywqZ5H29" target="_blank" rel="noopener noreferrer">💬 Join our Discord</a><h2 id="rkH">Ranks</h2><div class="tabs" id="rkTabs"></div><div id="lb"></div></section></div>
 <div class="view hide" id="vEv"><div id="evBody"></div></div>
-<div class="view hide" id="vAdmin"><div class="admWrap"><section style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button class="alt" id="admBack" type="button">‹ Airport</button><b style="font-size:18px">Admin</b><span class="sm" id="admFile" style="flex-basis:100%;color:#8aa0c0;font-weight:650">Loaded file 202611132347</span></section><div id="admBody"></div><section id="admLb" style="margin-top:12px"></section></div></div>
+<div class="view hide" id="vAdmin"><div class="admWrap"><section style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button class="alt" id="admBack" type="button">‹ Airport</button><b style="font-size:18px">Admin</b><span class="sm" id="admFile" style="flex-basis:100%;color:#8aa0c0;font-weight:650">Loaded file 202611282007</span></section><div id="admBody"></div><section id="admLb" style="margin-top:12px"></section></div></div>
 <div class="view hide" id="vCargo"><div class="cgpWrap"><section style="display:flex;align-items:center;gap:8px;margin-bottom:10px"><button class="alt" id="cgpBack" type="button">‹ Ramps</button><b style="font-size:18px">📦 Cargo</b><button class="iaInfoBtn" type="button" data-iainfo="cargo">i</button><span style="flex:1"></span><button class="alt rkAreaBtn" type="button" data-rkarea="cargo">🏆 Ranks</button><button class="alt cgpNav" id="cgpPrev" type="button" aria-label="Previous ramp">‹</button><button class="alt cgpNav" id="cgpNext" type="button" aria-label="Next ramp">›</button></section><div id="cgpBody"></div><section id="cgPrSec" style="margin-top:12px"></section><section id="cgLb" style="margin-top:12px"></section></div></div>
 <div class="view hide" id="vSpace">
  <div class="card sp3top"><button class="alt" id="sp_back" type="button">‹ Pads</button><b>Spaceport</b><span class="sm sp3c">Colony <b id="sp_colony">0</b></span><span class="sm" id="sp_left"></span></div>
@@ -516,6 +528,279 @@ header .hrow2{display:none!important}
 <div id="toast"></div>
 <div id="popup" class="hide"><div class="box" id="popBox"></div></div>
 <div id="adScr" class="hide"><div class="lbl">Sponsored · mock ad (no real ad SDK)</div><div class="fake">✈️</div><div class="mid" id="adTxt">Your ad would play here</div><div class="bar"><i id="adBar"></i></div><button id="adClose" disabled>Please wait…</button></div>
+<script id="snow-winter">/* Winter snow (OTA-friendly, server-flagged). Self-contained: no game state, no network, no in-game text.
+   OFF unless remote-config.json carries   "season": {"name":"winter","start":"<ISO>","end":"<ISO>"}   (or just "season":"winter") and now is inside the window.
+   Static ground snow is painted into the already-cached backgrounds (zero per-frame cost). Falling flakes are an optional capped overlay.
+   Test override (only with ?debug=1): snow=1 forces on, snow=0 forces off, flakes=0 / flakes=1 forces the flakes off / on. */
+(function(){"use strict";
+ var Q=(typeof location!=='undefined'&&location.search)||'',DBG=/[?&]debug=1(&|$)/.test(Q),qv=function(k){var m=Q.match(new RegExp('[?&]'+k+'=([^&]*)'));return m?m[1]:null};
+ var force=null,fflakes=null;if(DBG){var a=qv('snow'),b=qv('flakes');if(a==='1'||a==='0')force=a==='1';if(b==='1'||b==='0')fflakes=b==='1'}
+ var cfg=null,level=3,lowBatt=false,reduced=false,nav=typeof navigator!=='undefined'?navigator:{};
+ function tm(v){if(v==null||v==='')return null;var n=typeof v==='number'?v:Date.parse(v);return isFinite(n)?n:null}
+ function apply(o){var s=o&&typeof o==='object'?o.season:null,r=null;
+  if(typeof s==='string')s={name:s};
+  if(s&&typeof s==='object'&&s.off!==true&&String(s.name||s.id||'').toLowerCase()==='winter')r={s:tm(s.start),e:tm(s.end),fl:s.flakes!==false};
+  cfg=r;return !!r}
+ function on(){if(force!==null)return force;if(!cfg)return false;var n=Date.now();return (cfg.s==null||n>=cfg.s)&&(cfg.e==null||n<cfg.e)}
+ try{var mq=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');if(mq){reduced=!!mq.matches;var ch=function(e){reduced=!!e.matches};mq.addEventListener?mq.addEventListener('change',ch):mq.addListener&&mq.addListener(ch)}}catch(e){}
+ try{if(nav.getBattery)nav.getBattery().then(function(b){var u=function(){lowBatt=!b.charging&&b.level<=.2};u();b.addEventListener('levelchange',u);b.addEventListener('chargingchange',u)}).catch(function(){})}catch(e){}
+ function lowEnd(){var c=nav.connection;return !!((c&&c.saveData)||(nav.deviceMemory&&nav.deviceMemory<=2)||(nav.hardwareConcurrency&&nav.hardwareConcurrency<=2))}
+ function flakesOn(){if(!on())return false;if(fflakes!==null)return fflakes&&level>0;if(cfg&&!cfg.fl)return false;return level>0&&!reduced&&!lowBatt&&!lowEnd()}
+ /* ---- helpers ---- */
+ function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+ function mk(w,h){var c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c}
+ function rr(g,x,y,w,h,r){r=Math.min(r,w/2,h/2);g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+ /* organic plowed edge: a rounded rectangle whose outline wobbles by about +-1.3 px (smooth noise), returned as a polyline */
+ function shapePts(c,sd){var r=Math.min(c.r||6,c.w/2,c.h/2),p=[],s=0,r1=rng(sd),p1=r1()*6,p2=r1()*6,x,y,i,x0=c.x,y0=c.y,x1=c.x+c.w,y1=c.y+c.h;
+  function add(px,py,nx,ny){var q=.85*(Math.sin(s*.23+p1)*.6+Math.sin(s*.57+p2)*.4);p.push([px+nx*q,py+ny*q]);s+=2.2}
+  function arc(cx,cy,a0){for(i=0;i<=5;i++){var a=a0+i/5*1.5708;add(cx+Math.cos(a)*r,cy+Math.sin(a)*r,Math.cos(a),Math.sin(a))}}
+  for(x=x0+r;x<x1-r;x+=5)add(x,y0,0,-1);arc(x1-r,y0+r,-1.5708);
+  for(y=y0+r;y<y1-r;y+=5)add(x1,y,1,0);arc(x1-r,y1-r,0);
+  for(x=x1-r;x>x0+r;x-=5)add(x,y1,0,1);arc(x0+r,y1-r,1.5708);
+  for(y=y1-r;y>y0+r;y-=5)add(x0,y,-1,0);arc(x0+r,y0+r,3.1416);
+  return p}
+ /* ---- ground layer: snow with plowed (cleared) shapes, snow banks and a dusting; cleared = [{x,y,w,h,r}] in logical px ---- */
+ function layer(w,h,res,top,clr,seed){
+  var cv=mk(w*res,h*res),g=cv.getContext('2d'),R=rng(seed||7),i;g.scale(res,res);
+  g.save();g.beginPath();g.rect(0,top,w,h-top);g.clip();
+  var gr=g.createLinearGradient(0,top,0,h);gr.addColorStop(0,'#bccbe0');gr.addColorStop(1,'#a9bbd4');g.fillStyle=gr;g.fillRect(0,top,w,h-top);
+  /* soft drifts (light) and hollows (cool shade) */
+  for(i=0;i<34;i++){var x=R()*w,y=top+R()*(h-top),rx=26+R()*70,ry=rx*(.28+R()*.3),lt=R()<.6,rg=g.createRadialGradient(0,0,0,0,0,rx);
+   rg.addColorStop(0,lt?'rgba(240,246,253,.42)':'rgba(112,134,172,.26)');rg.addColorStop(1,lt?'rgba(240,246,253,0)':'rgba(112,134,172,0)');g.save();g.translate(x,y);g.rotate((R()-.5)*.3);g.scale(1,ry/rx);g.fillStyle=rg;g.beginPath();g.arc(0,0,rx,0,6.3);g.fill();g.restore()}
+  /* wind ripples */
+  g.lineCap='round';for(i=0;i<46;i++){var x2=R()*w,y2=top+4+R()*(h-top-8),l=10+R()*24;g.strokeStyle=R()<.5?'rgba(244,249,255,.55)':'rgba(120,142,180,.28)';g.lineWidth=.7+R()*.8;g.beginPath();g.moveTo(x2,y2);g.quadraticCurveTo(x2+l/2,y2-1.6-R()*1.6,x2+l,y2+R()*1.2);g.stroke()}
+  /* sparkle */
+  g.fillStyle='rgba(255,255,255,.85)';for(i=0;i<130;i++){var sx=R()*w,sy=top+R()*(h-top),s=R()<.2?1.5:.9;g.fillRect(sx,sy,s,s)}
+  g.fillStyle='rgba(96,118,158,.35)';for(i=0;i<90;i++)g.fillRect(R()*w,top+R()*(h-top),1,1);
+  g.restore();
+  if(clr&&clr.length){
+   var SP=clr.map(function(c,ci){return shapePts(c,(seed||7)*31+ci)}),n=clr.length;
+   function pth(k){var P=SP[k];g.moveTo(P[0][0],P[0][1]);for(var m=1;m<P.length;m++)g.lineTo(P[m][0],P[m][1]);g.closePath()}
+   function pathAll(){g.beginPath();for(var k=0;k<n;k++)pth(k)}
+   /* snow banks along every plowed edge: soft ridge shadow on the ground, then 4 feathered rings (drawn first, the plowed area then cuts the inner half away) */
+   g.save();g.beginPath();g.rect(0,top,w,h-top);g.clip();g.lineJoin='round';
+   [[19,'rgba(104,128,168,.10)'],[14,'rgba(104,128,168,.13)'],[11.5,'rgba(196,212,232,.80)'],[8.5,'#d9e4f1'],[5.6,'#e9f1fa'],[2.8,'#f6faff']].forEach(function(r){pathAll();g.lineWidth=r[0];g.strokeStyle=r[1];g.stroke()});
+   /* small frozen lumps along the bank crest */
+   g.fillStyle='rgba(250,252,255,.9)';for(i=0;i<n;i++){var P=SP[i];for(var m=0;m<P.length;m+=3){if(R()<.45){var rr_=.8+R()*1.5;g.beginPath();g.ellipse(P[m][0]+(R()-.5)*3,P[m][1]+(R()-.5)*3,rr_*1.5,rr_,R()*3,0,6.3);g.fill()}}}
+   g.restore();
+   g.save();g.globalCompositeOperation='destination-out';g.fillStyle='#000';pathAll();g.fill();g.restore();
+   /* bank shadow on the cleared side (light from the top-left): cleared minus cleared shifted by (3,3), soft */
+   var sh=mk(w*res,h*res),sg=sh.getContext('2d');sg.scale(res,res);sg.fillStyle='rgba(6,12,28,.34)';sg.beginPath();SP.forEach(function(P){sg.moveTo(P[0][0],P[0][1]);for(var m=1;m<P.length;m++)sg.lineTo(P[m][0],P[m][1]);sg.closePath()});sg.fill();
+   sg.globalCompositeOperation='destination-out';sg.fillStyle='#000';sg.save();sg.translate(3,3);sg.beginPath();SP.forEach(function(P){sg.moveTo(P[0][0],P[0][1]);for(var m=1;m<P.length;m++)sg.lineTo(P[m][0],P[m][1]);sg.closePath()});sg.fill();sg.restore();
+   g.save();pathAll();g.clip();g.setTransform(1,0,0,1,0,0);g.drawImage(sh,0,0);g.globalAlpha=.45;g.drawImage(sh,res,res);g.restore();
+   /* the plowed ground is not a black cut-out: a cool wet tint over the asphalt + a feathered melt/slush halo that fades inward from every bank */
+   g.save();pathAll();g.clip();g.fillStyle='rgba(176,198,226,.15)';g.fillRect(0,0,w,h);g.restore();
+   for(i=0;i<n;i++){g.save();g.beginPath();g.rect(-50,-50,w+100,h+100);for(var k3=0;k3<n;k3++)if(k3!==i)pth(k3);g.clip('evenodd');
+    g.beginPath();pth(i);g.clip();g.lineJoin='round';
+    [[16,.05],[10,.07],[5.4,.09],[2.2,.12]].forEach(function(r){g.beginPath();pth(i);g.lineWidth=r[0];g.strokeStyle='rgba(214,226,244,'+r[1]+')';g.stroke()});g.restore()}
+   /* a very light dusting + salt streaks on the cleared asphalt */
+   g.save();pathAll();g.clip();
+   g.fillStyle='rgba(235,243,252,.11)';for(i=0;i<120;i++)g.fillRect(R()*w,top+R()*(h-top),R()<.3?2:1,1);
+   g.strokeStyle='rgba(225,236,250,.06)';g.lineWidth=2.5;for(i=0;i<22;i++){var ax=R()*w,ay=top+R()*(h-top);g.beginPath();g.moveTo(ax,ay);g.lineTo(ax+R()*18-9,ay+R()*26);g.stroke()}
+   g.restore()}
+  return cv}
+ var CA={};
+ function cached(key,build){var v=CA[key];if(v)return v;var ks=Object.keys(CA);if(ks.length>48)delete CA[ks[0]];return CA[key]=build()}
+ function rs(res){return Math.max(1,Math.min(3,Math.ceil(res||1)))}
+ /* ---- Terminal gate view (400x640, drawn every frame: one cached drawImage) ---- */
+ function gate(g,W,H,stairs,CX){var K=(g.getTransform?g.getTransform().a:2)||2,res=rs(K),top=stairs?112:150,wall=stairs?118:154;
+  var L=cached('g'+(stairs?1:0)+'@'+res,function(){return layer(W,H,res,top,[
+   {x:CX-16,y:wall+6,w:32,h:H-wall,r:7},                         /* stand / lead-in corridor (yellow line + stop bar stay clear) */
+   {x:-10,y:wall+8,w:CX+6,h:28,r:8}                              /* service lane from the left edge to the stand (the plow's route) */
+  ],stairs?11:5)});
+  g.drawImage(L,0,0,W,H)}
+ /* ---- Cargo scene background (drawn into the cached bgFor canvas; g is already scaled by res) ---- */
+ function cargo(g,SW,SH,res,CX,NOSEY,P){var cl=[{x:CX-16,y:156,w:32,h:SH-150,r:7}];if(!(P&&P.forklift))cl.push({x:1,y:149,w:104,h:46,r:7});
+  var L=layer(SW,SH,rs(res),150,cl,23);g.drawImage(L,0,0,SW,SH);
+  /* warehouse roof: crisp snow along the eaves, drifts in the corners and on the skylights (sign and dock doors stay clear) */
+  g.save();g.beginPath();g.rect(0,0,SW,146);g.clip();var R=rng(31),i,x;
+  g.fillStyle='#eaf2fb';g.fillRect(0,0,SW,4);g.beginPath();g.moveTo(0,4);
+  for(x=0;x<=SW;x+=9){g.quadraticCurveTo(x+4.5,4+3+R()*4,x+9,4)}g.lineTo(SW,0);g.lineTo(0,0);g.closePath();g.fill();
+  g.fillStyle='rgba(120,142,180,.35)';g.fillRect(0,4,SW,1);
+  function mound(x0,y0,w0,h0){g.beginPath();g.moveTo(x0,y0+h0);g.bezierCurveTo(x0+w0*.1,y0+h0*.1,x0+w0*.35,y0-h0*.1,x0+w0*.55,y0+h0*.2);g.bezierCurveTo(x0+w0*.75,y0+h0*.4,x0+w0*.9,y0+h0*.5,x0+w0,y0+h0);g.closePath();g.fillStyle='#e4edf8';g.fill();g.strokeStyle='rgba(110,132,172,.55)';g.lineWidth=1;g.stroke()}
+  mound(0,30,44,16);mound(SW-52,26,52,20);mound(164,46,38,8);mound(264,42,46,10);
+  for(i=0;i<5;i++){g.fillStyle='rgba(236,244,252,.92)';g.fillRect(14+i*78+2,12,24+R()*12,4);g.fillRect(14+i*78+2,12,10,8)} /* snow resting on the skylights */
+  g.restore()}
+ /* ---- Spaceport pad background: sc = scene(i); g already scaled by k ---- */
+ function space(g,SW,Hc,TY,sc,k){var span=(sc.g&&sc.g.span||40)*sc.s,L=(sc.g&&sc.g.L||60)*sc.s,x0=Math.max(8,sc.nx-L-18),x1=Math.min(SW-8,sc.nx+26),
+   cl=[{x:-10,y:TY+4,w:SW+20,h:14,r:5},{x:x0,y:Math.max(TY+10,sc.cy-span/2-10),w:x1-x0,h:Math.min(Hc-TY-14,span+20),r:12},{x:-10,y:sc.cy-17,w:SW+20,h:34,r:9}];
+  g.drawImage(layer(SW,Hc,rs(k),TY+4,cl,41+(sc.id?String(sc.id).length:0)),0,0,SW,Hc)}
+ /* ---- falling flakes: stateless (position = f(time)), <=40 particles, two batched fills per frame, self-throttling ---- */
+ var NF=40,X0=[],PH=[],SP=[],FR=[],AM=[],SZ=[],Rf=rng(99),j;for(j=0;j<NF;j++){X0.push(Rf());PH.push(Rf()*6.28);SP.push(14+Rf()*20);FR.push(.5+Rf()*.9);AM.push(3+Rf()*7);SZ.push(Rf()<.35?1.7:1.05)}
+ var T={};
+ function flakes(g,w,h,t,top,key){if(!flakesOn())return;key=key||'f';var s=T[key]||(T[key]={n:0,a:0,pt:0,sl:0}),now=typeof performance!=='undefined'?performance.now():Date.now(),d=now-s.pt;s.pt=now;
+  if(d>0&&d<250){s.a+=d;s.n++;if(s.n>=90){var avg=s.a/s.n;s.a=0;s.n=0;if(avg>46){if(++s.sl>=2){level--;s.sl=0}}else s.sl=0}} /* two slow windows in a row (~<22 fps): halve the flakes, then switch them off */
+  var n=Math.min(NF,Math.round(NF*(w*h)/(400*640)))>>Math.max(0,3-level);if(n<=0)return; /* level 3 = all, 2 = half, 1 = quarter, 0 = off */
+  var span=h-top,i,x,y;g.save();g.fillStyle='rgba(255,255,255,.9)';g.beginPath();
+  for(i=0;i<n;i++){if(SZ[i]<1.5)continue;y=top+((i*37.7%span)+t*SP[i])%span;x=((X0[i]*w+Math.sin(t*FR[i]+PH[i])*AM[i]+t*4)%w+w)%w;g.moveTo(x+SZ[i],y);g.arc(x,y,SZ[i],0,6.3)}g.fill();
+  g.fillStyle='rgba(255,255,255,.62)';g.beginPath();
+  for(i=0;i<n;i++){if(SZ[i]>=1.5)continue;y=top+((i*37.7%span)+t*SP[i])%span;x=((X0[i]*w+Math.sin(t*FR[i]+PH[i])*AM[i]+t*4)%w+w)%w;g.moveTo(x+SZ[i],y);g.arc(x,y,SZ[i],0,6.3)}g.fill();g.restore()}
+ /* ---- Lane snow: patchy build-up on the plowed lanes while a plane / freighter / shuttle is parked, and a snow plow that clears the lane
+        between planes. VISUAL ONLY: it reads the phase the game is already in (never writes game state, never moves a timer), so cycle time and economy
+        cannot change. The patch shapes are painted once into three small cached masks per lane; a frame is at most 3 clipped drawImage calls + the truck. ---- */
+ var plowForce=null,frz=null;if(DBG){var pf=qv('plow');if(pf==='1'||pf==='0')plowForce=pf==='1'}
+ function animOK(){if(plowForce!==null)return plowForce;return !reduced&&!lowBatt&&!lowEnd()&&level>=2} /* low-end / reduced-motion / low-battery / slow device: no truck, patches clear with a short fade */
+ var clamp=function(x,a,b){return x<a?a:x>b?b:x};
+ var PLOW_MAX=4.5,PLOW_MIN=1.3;
+ /* ---- phase adapters: game phase -> {a: patch level 0..1, pu: plow progress 0..1 (-1 = no plow), f: fade 0..1 (quick-clear)} ---- */
+ function plowWin(e,Wn){ /* e = seconds into the empty-lane window, Wn = window length */
+  var D=Math.min(PLOW_MAX,Wn-.1);if(!(D>=PLOW_MIN)||!animOK())return{q:true,f:clamp(1-(e-.15)/.45,0,1)};return{q:false,pu:e/D}}
+ function res3(a,e,Wn){var w=plowWin(e,Wn);if(w.q)return{a:a,pu:-1,f:w.f};return w.pu<0?{a:a,pu:-1,f:1}:w.pu>=1?{a:0,pu:-1,f:1}:{a:a,pu:w.pu,f:1}}
+ var AD={
+  gate:function(s){var ph=s.ph,a=0;
+   if(ph==='board')return{a:.7*clamp(s.tau/Math.max(1,s.dur),0,1),pu:-1,f:1};
+   if(ph==='hold')return{a:.7+.3*clamp(1-s.timer/s.hold,0,1),pu:-1,f:1};
+   if(ph==='push')return{a:1,pu:-1,f:1};
+   if(ph==='gap'){var w0=.5;return res3(1,s.gapEl-w0,Math.max(0,s.wait-.2)-w0)} /* the truck starts just after the tug clears and is done before the next plane taxis in */
+   return{a:a,pu:-1,f:1}},
+  cargo:function(s){var D=s.D,ph=s.ph,Wn=.03*D.out+D.gap+.35;
+   if(ph==='in')return res3(1,.03*D.out+D.gap+s.tau,Wn);
+   if(ph==='load')return{a:.8*clamp(s.tau/D.load,0,1),pu:-1,f:1};
+   if(ph==='hold')return{a:.8+.2*clamp(s.tau/D.hold,0,1),pu:-1,f:1};
+   if(ph==='out'){var e=s.tau-.97*D.out;return e<0?{a:1,pu:-1,f:1}:res3(1,e,Wn)}
+   if(ph==='gap')return res3(1,.03*D.out+s.tau,Wn);
+   return{a:0,pu:-1,f:1}},
+  space:function(s){var sc=s.sc,SW=s.SW,Lp=sc.L,ph=s.ph,
+    v=clamp((SW-(sc.nx-Lp)+6)/(SW+Lp+30),0,1),uOff=v<.5?Math.sqrt(v/2):1-Math.sqrt((1-v)/2), /* departing ship fully off the right edge */
+    uArr=1-Math.pow(clamp(sc.nx/(SW+Lp),.01,1),1/2.2), /* arriving nose reaches the left edge */
+    tail=s.TDEP*(1-uOff),Wn=tail+s.TGAP+s.TA*uArr;
+   if(ph==='board')return{a:.7*clamp(s.bt/Math.max(1,s.bdur),0,1),pu:-1,f:1};
+   if(ph==='hold')return{a:.7+.3*clamp(s.t/s.THOLD,0,1),pu:-1,f:1};
+   if(ph==='depart'){var u=s.t/s.TDEP;return u<uOff?{a:1,pu:-1,f:1}:res3(1,(u-uOff)*s.TDEP,Wn)}
+   if(ph==='gap')return res3(1,tail+s.t,Wn);
+   if(ph==='arrive')return res3(1,tail+s.TGAP+s.t,Wn);
+   return{a:0,pu:-1,f:1}}};
+ /* ---- cached patch masks: 3 layers per lane (specks -> patches -> drifts), nested so the build-up is progressive ---- */
+ var SOFT=null;
+ function soft(){if(SOFT)return SOFT;var c=mk(48,48),g=c.getContext('2d'),gr=g.createRadialGradient(24,24,0,24,24,24);gr.addColorStop(0,'rgba(240,247,255,1)');gr.addColorStop(.4,'rgba(240,247,255,.6)');gr.addColorStop(1,'rgba(240,247,255,0)');g.fillStyle=gr;g.fillRect(0,0,48,48);return SOFT=c}
+ function stamp(g,x,y,rx,ry,rot,al){g.save();g.translate(x,y);g.rotate(rot);g.globalAlpha=al;g.drawImage(soft(),-rx,-ry,rx*2,ry*2);g.restore()}
+ /* Thin natural snow, 3 nested translucent layers per lane (alpha-faded in by the build-up level): 1 dusting (soft specks), 2 wind-streaks along the lane,
+    3 feathered drifts that gather toward the banks. Tire / taxi tracks are cut out of every layer (more in the thick ones) so the lane markings show through. */
+ function masks(key,w,h,res,vertical,seed){return cached('m'+key+'@'+res,function(){
+  var R=rng(seed),out=[],i,li,cv,g,Lg=vertical?h:w,Wd=vertical?w:h,rot0=vertical?1.5708:0,c=Wd/2,tr=Wd>30?6.2:5.6;
+  function edge(){var r=R();return r<.45?R()*Wd*.28:r<.7?Wd-R()*Wd*.28:R()*Wd}
+  function at(u,v,rx,ry,rot,al){var x=vertical?v:u,y=vertical?u:v;stamp(g,x,y,vertical?ry:rx,vertical?rx:ry,rot,al)}
+  function stampL(u,v,rl,rw,tilt,al){ /* rl along the lane, rw across it */
+   var x=vertical?v:u,y=vertical?u:v;g.save();g.translate(x,y);g.rotate(rot0+tilt);g.globalAlpha=al;g.drawImage(soft(),-rl,-rw,rl*2,rw*2);g.restore()}
+  for(li=0;li<3;li++){cv=mk(w*res,h*res);g=cv.getContext('2d');g.scale(res,res);
+   if(li===0){for(i=0;i<Lg*Wd/48;i++)stampL(R()*Lg,R()<.5?edge():R()*Wd,1.4+R()*2.4,1.1+R()*1.6,R()*3,.28+R()*.2)}
+   else if(li===1){for(i=0;i<Lg*Wd/230;i++){var u=R()*Lg,v=R()<.7?edge():R()*Wd,tl=(R()-.5)*.16;stampL(u,v,9+R()*20,1.2+R()*2.3,tl,.36+R()*.2);
+     if(R()<.5)stampL(u+14+R()*12,v+(R()-.5)*2.4,6+R()*12,1+R()*1.6,tl,.3+R()*.16)}}
+   else{for(i=0;i<Lg*Wd/95;i++){var u2=R()*Lg,v2=R()<.55?edge():R()*Wd;stampL(u2,v2,6+R()*13,2.6+R()*4.8,(R()-.5)*.45,.3+R()*.22)}
+    for(i=0;i<Lg*Wd/900;i++)stampL(R()*Lg,R()<.5?R()*Wd*.2:Wd-R()*Wd*.2,10+R()*12,3.4+R()*3.2,(R()-.5)*.2,.5+R()*.15)} /* a few drifts hugging the banks */
+   /* tracks where the aircraft / tug rolled: two tire tracks and a broken taxi-line track, worn through the snow */
+   var cut=[.45,.8,.95][li];g.globalCompositeOperation='destination-out';
+   [[c-tr,1.45,.9],[c+tr,1.45,.9],[c,.95,.55]].forEach(function(T){var u3=-4;while(u3<Lg+4){var seg=T[2]<.6?(R()<.5?4:9):(R()<.08?0:14+R()*10),dv=(R()-.5)*.5;
+     if(seg>0)for(var q=0;q<seg;q+=2.6)stampL(u3+q,T[0]+dv,3.4,T[1]*(1.2+.5*R()),0,cut*(T[2]>.6?.95:.7));u3+=seg+(T[2]<.6?(R()<.5?4:7):(R()<.1?6:0))}});
+   g.globalCompositeOperation='source-over';
+   /* feather the lane's two long edges (where the lane widens into a pad there is no bank to hide a hard cut) */
+   g.globalCompositeOperation='destination-in';var fe=vertical?g.createLinearGradient(0,0,w,0):g.createLinearGradient(0,0,0,h),fk=Math.min(.3,6/Wd);
+   fe.addColorStop(0,'rgba(0,0,0,.05)');fe.addColorStop(fk,'#000');fe.addColorStop(1-fk,'#000');fe.addColorStop(1,'rgba(0,0,0,.05)');g.fillStyle=fe;g.fillRect(0,0,w,h);g.globalCompositeOperation='source-over';
+   out.push(cv)}
+  return out})}
+ /* ---- the plow truck: original top-down art in the game's style (soft shadow, light top, navy outline); faces UP in its own frame ---- */
+ var OUTL='rgba(24,34,56,.92)',BA=-.5,BC=Math.cos(BA),BS=Math.sin(BA); /* blade angle: right end leads, snow is cast off the trailing (left) end */
+ function truck(res){return cached('plow2@'+res,function(){var cv=mk(60*res,76*res),g=cv.getContext('2d');g.scale(res,res);g.translate(30,46);
+  function rr2(x,y,w,h,r){g.beginPath();rr(g,x,y,w,h,r)}
+  function lg(x0,x1,st){var l=g.createLinearGradient(x0,0,x1,0);for(var i=0;i<st.length;i++)l.addColorStop(st[i][0],st[i][1]);return l}
+  /* soft offset shadow (same language as the tug / loaders) */
+  g.fillStyle='rgba(0,0,0,.27)';rr2(-7.4+2,-10.4+2.6,14.8,31.4,3);g.fill();
+  g.fillStyle='#161c2a';[[-7.7,-5],[7.7,-5],[-7.9,9.2],[7.9,9.2],[-7.9,14.6],[7.9,14.6]].forEach(function(p){g.fillRect(p[0]-1.3,p[1]-2.7,2.6,5.4)}); /* 6 wheels, dual rear axle */
+  g.fillStyle='#2a3142';g.fillRect(-4.4,-1,8.8,4); /* chassis between cab and body */
+  /* dump body with a salt load */
+  rr2(-7,1.4,14,19.8,2.2);g.fillStyle=lg(-7,7,[[0,'#dc6a14'],[.5,'#ff9a35'],[1,'#c75d0e']]);g.fill();g.strokeStyle=OUTL;g.lineWidth=.9;g.stroke();
+  rr2(-5.1,3.2,10.2,15.6,1.4);g.fillStyle='#7a4312';g.fill();
+  rr2(-4.3,4.6,8.6,13,2.8);g.fillStyle='#e4ecf7';g.fill();g.fillStyle='rgba(120,140,176,.32)';rr2(.8,6.6,3.5,11,1.6);g.fill();g.fillStyle='rgba(255,255,255,.95)';rr2(-3.6,5.2,4.2,5.4,1.8);g.fill();g.fillStyle='rgba(150,168,200,.7)';[[-2,13],[1.6,9.4],[-.4,16],[2.4,15]].forEach(function(d){g.fillRect(d[0],d[1],.9,.9)});
+  g.strokeStyle='rgba(255,196,120,.55)';g.lineWidth=.6;for(var yy=5;yy<18;yy+=3.2){g.beginPath();g.moveTo(-6.4,yy);g.lineTo(-5.2,yy);g.moveTo(5.2,yy);g.lineTo(6.4,yy);g.stroke()}
+  g.save();rr2(-7,1.4,14,19.8,2.2);g.clip();for(var xx=-7;xx<7;xx+=3.5){g.fillStyle=((xx+7)/3.5)%2<1?'#f2c21b':'#1b2234';g.fillRect(xx,19.3,1.9,2)}g.restore(); /* hazard stripe on the tailgate */
+  /* cab */
+  rr2(-7.4,-10.6,14.8,12.2,3.3);g.fillStyle=lg(-7.4,7.4,[[0,'#f08220'],[.5,'#ffb04a'],[1,'#d97012']]);g.fill();g.strokeStyle=OUTL;g.lineWidth=.9;g.stroke();
+  g.fillStyle='rgba(255,208,140,.55)';rr2(-5.4,-4.6,10.8,5.4,1.6);g.fill();
+  g.fillStyle='#22304f';rr2(-5.6,-8.4,11.2,4.4,1.5);g.fill();g.fillStyle='rgba(255,255,255,.40)';g.fillRect(-4.7,-7.7,3.6,1.1);g.fillRect(1.2,-7.7,1.7,1.1);
+  g.fillStyle='#2a3142';rr2(-6.8,-11.5,13.6,2.1,1);g.fill();g.fillStyle='#fff6c9';g.fillRect(-6.2,-11.3,2.4,1.4);g.fillRect(3.8,-11.3,2.4,1.4);g.fillStyle='#ff9a35';g.fillRect(-1.2,-11.3,2.4,1.1);
+  g.fillStyle='#161c2a';g.fillRect(-9.3,-7.4,1.9,3.6);g.fillRect(7.4,-7.4,1.9,3.6); /* mirrors */
+  g.fillStyle='#161c2a';rr2(-3.2,-2.6,6.4,2.8,1.2);g.fill(); /* beacon base on the roof */
+  /* push frame (A-frame arms from the bumper to the blade) */
+  g.strokeStyle='#39425a';g.lineWidth=2.1;g.lineCap='round';g.beginPath();g.moveTo(-4.4,-10.8);g.lineTo(-3.8,-16.6);g.moveTo(4.4,-10.8);g.lineTo(6.7,-22.3);g.stroke();
+  g.strokeStyle='rgba(180,194,220,.5)';g.lineWidth=.6;g.beginPath();g.moveTo(-4.4,-10.8);g.lineTo(-3.8,-16.6);g.moveTo(4.4,-10.8);g.lineTo(6.7,-22.3);g.stroke();
+  /* angled blade at the FRONT: steel moldboard, rubber cutting edge on the leading face, hazard stripe, yellow marker on the leading tip */
+  g.save();g.translate(0,-22);g.rotate(BA);
+  g.fillStyle='rgba(0,0,0,.27)';rr2(-14+2.2,-3.4+3,28,6.8,2.4);g.fill();
+  rr2(-14,-3.4,28,6.8,2.4);var gl=g.createLinearGradient(0,-3.4,0,3.4);gl.addColorStop(0,'#e4ebf6');gl.addColorStop(.5,'#a9b7cf');gl.addColorStop(1,'#6a7894');g.fillStyle=gl;g.fill();g.strokeStyle=OUTL;g.lineWidth=.9;g.stroke();
+  g.save();rr2(-14,-3.4,28,6.8,2.4);g.clip();
+  g.fillStyle='#10151f';g.fillRect(-14,-3.4,28,1.5);
+  for(var bx=-13;bx<13;bx+=4){g.fillStyle=((bx+13)/4)%2<1?'#f2c21b':'#1b2234';g.fillRect(bx,1.6,2.4,1.8)}
+  g.strokeStyle='rgba(30,40,64,.35)';g.lineWidth=.55;for(var rx=-10;rx<=10;rx+=5){g.beginPath();g.moveTo(rx,-1.6);g.lineTo(rx,1.4);g.stroke()}
+  g.fillStyle='rgba(255,255,255,.5)';g.fillRect(-12.6,-1.4,24,.8);g.restore();
+  g.fillStyle='#f2c21b';rr2(12.2,-3.4,2.2,6.8,.8);g.fill();g.strokeStyle=OUTL;g.lineWidth=.6;g.stroke();
+  g.restore();
+  return cv})}
+ function hash(i){var x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+ function drawPlow(g,x,y,ang,t,res,load){var sp=truck(rs(res)),i;
+  g.save();g.translate(x,y);g.rotate(ang);
+  /* freshly wiped stripe behind the truck: wet sheen fading out, crisp swath edge, and a thin windrow along the discharge side */
+  var ws=g.createLinearGradient(0,8,0,70);ws.addColorStop(0,'rgba(176,210,244,.22)');ws.addColorStop(1,'rgba(176,210,244,0)');g.fillStyle=ws;g.fillRect(-12.4,8,24.8,62);
+  var wl=g.createLinearGradient(0,-14,0,64);wl.addColorStop(0,'rgba(246,250,255,.8)');wl.addColorStop(.5,'rgba(236,244,253,.28)');wl.addColorStop(1,'rgba(236,244,253,0)');g.strokeStyle=wl;g.lineWidth=2.6;g.lineCap='round';g.beginPath();g.moveTo(-13.6,-13);for(i=1;i<=10;i++)g.lineTo(-13.6+Math.sin(i*1.7)*.6,-13+i*5);g.stroke();
+  var er=g.createLinearGradient(0,-10,0,50);er.addColorStop(0,'rgba(228,238,252,.5)');er.addColorStop(1,'rgba(228,238,252,0)');g.strokeStyle=er;g.lineWidth=.9;g.beginPath();g.moveTo(12.6,-10);g.lineTo(12.6,50);g.stroke();
+  /* amber glow cast on the snow, pulsing with the beacon */
+  var ph=(t*1.6)%1,fl=ph<.5?1-ph*1.4:.15,gr=g.createRadialGradient(0,-2,0,0,-2,28);gr.addColorStop(0,'rgba(255,176,40,'+(.22*fl+.04)+')');gr.addColorStop(1,'rgba(255,176,40,0)');g.fillStyle=gr;g.beginPath();g.arc(0,-2,28,0,6.3);g.fill();
+  g.drawImage(sp,-30,-46,60,76);
+  /* snow rolling along the blade's leading face toward the discharge (left) end, then thrown off that end */
+  g.save();g.translate(0,-22);g.rotate(BA);
+  for(i=0;i<8;i++){var bx=-13+i*2.9,r=(3.7-i*.38)*(.55+.45*load);if(r<.9)r=.9;var by=-4.5-r*.35;
+   g.fillStyle='rgba(54,74,112,.30)';g.beginPath();g.ellipse(bx+.8,by+1.1,r*1.2,r*.85,0,0,6.3);g.fill();
+   g.fillStyle=i%2?'#f1f6fc':'#fbfdff';g.beginPath();g.ellipse(bx,by,r*1.15,r*.85,0,0,6.3);g.fill()}
+  g.restore();
+  /* spray off the blade's trailing tip: 16 stateless particles in two batched fills + a soft fan */
+  var tx=-14*BC,ty=-22-14*BS,fan=g.createRadialGradient(tx-9,ty+3,0,tx-9,ty+3,15);fan.addColorStop(0,'rgba(255,255,255,.30)');fan.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=fan;g.beginPath();g.arc(tx-9,ty+3,15,0,6.3);g.fill();
+  for(var pass=0;pass<2;pass++){g.fillStyle=pass?'rgba(244,249,255,.5)':'rgba(250,252,255,.92)';g.beginPath();
+   for(i=pass;i<16;i+=2){var u=(t*2.2+i/16)%1,hh=hash(i),px=tx-1-u*(15+8*hh),py=ty+1+u*(4+7*hash(i+9))+(hash(i+3)-.5)*3*u,rs_=(pass?1.2:1.9)*(1-u*.55);g.moveTo(px+rs_,py);g.arc(px,py,rs_,0,6.3)}g.fill()}
+  /* beacon: amber dome, flash + glow lobe */
+  var on=ph<.5,bx2=0,by2=-1.2;g.fillStyle='#3a2a10';g.beginPath();g.arc(bx2,by2,2.9,0,6.3);g.fill();
+  g.fillStyle=on?'#ffd45a':'#a56a10';g.beginPath();g.arc(bx2,by2,2.2,0,6.3);g.fill();
+  if(on){var bg=g.createRadialGradient(bx2,by2,0,bx2,by2,10);bg.addColorStop(0,'rgba(255,214,90,.6)');bg.addColorStop(1,'rgba(255,170,30,0)');g.fillStyle=bg;g.beginPath();g.arc(bx2,by2,10,0,6.3);g.fill();
+   g.fillStyle='rgba(255,236,160,.95)';g.beginPath();g.arc(bx2-.6,by2-.7,.9,0,6.3);g.fill()}
+  g.restore()}
+ /* ---- lane geometry per view + the truck's route ---- */
+ function route(pts,arc){ /* polyline with a rounded corner; returns {len,at(s)->{x,y,ang}} */
+  var P=[],i,L=0;for(i=0;i<pts.length;i++)P.push(pts[i]);
+  var S=[0];for(i=1;i<P.length;i++){L+=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);S.push(L)}
+  return{len:L,pts:P,S:S,at:function(s){s=clamp(s,0,L);var j=1;while(j<S.length-1&&s>S[j])j++;var a=P[j-1],b=P[j],f=(s-S[j-1])/Math.max(1e-6,S[j]-S[j-1]),dx=b[0]-a[0],dy=b[1]-a[1];return{x:a[0]+dx*f,y:a[1]+dy*f,ang:Math.atan2(dx,-dy),dx:dx/Math.hypot(dx,dy),dy:dy/Math.hypot(dx,dy)}}}}
+ function arcPts(cx,cy,r,a0,a1,n){var o=[],i;for(i=0;i<=n;i++){var a=a0+(a1-a0)*i/n;o.push([cx+Math.cos(a)*r,cy+Math.sin(a)*r])}return o}
+ function halfPlane(q){ /* the not-yet-wiped side of the blade line: blade centre is 22 px ahead of the truck, the blade axis is the truck's local (cos,sin)(BA) */
+  var c=Math.cos(Math.atan2(q.dx,-q.dy)),sn=Math.sin(Math.atan2(q.dx,-q.dy)),ax=BC*c-BS*sn,ay=BC*sn+BS*c,nl=[BS,-BC],nx=nl[0]*c-nl[1]*sn,ny=nl[0]*sn+nl[1]*c;
+  return{cx:q.x+q.dx*22,cy:q.y+q.dy*22,ax:ax,ay:ay,nx:nx,ny:ny}}
+ function layers(g,k,key,rect,vertical,seed,a,f,res,hp){ /* draw the 3 patch masks for a lane, only on the not-yet-plowed side of the blade */
+  var M=masks(key,rect.w,rect.h,rs(res),vertical,seed),lo=!animOK(),al;
+  g.save();g.beginPath();g.rect(rect.x,rect.y,rect.w,rect.h);g.clip();
+  if(hp){var L=600;g.beginPath();g.moveTo(hp.cx-hp.ax*L,hp.cy-hp.ay*L);g.lineTo(hp.cx+hp.ax*L,hp.cy+hp.ay*L);g.lineTo(hp.cx+hp.ax*L+hp.nx*L,hp.cy+hp.ay*L+hp.ny*L);g.lineTo(hp.cx-hp.ax*L+hp.nx*L,hp.cy-hp.ay*L+hp.ny*L);g.closePath();g.clip()}
+  for(var i=0;i<3;i++){al=lo?(a>[.25,.55,.85][i]?1:0):clamp(a*3-i,0,1);al*=f;if(al<=.01)continue;g.globalAlpha=al;g.drawImage(M[i],rect.x,rect.y,rect.w,rect.h)}
+  g.restore()}
+ function plowIn(g,rects,q,t,K){g.save();g.beginPath();rects.forEach(function(c){g.rect(c.x-9,c.y-9,c.w+18,c.h+18)});g.clip();drawPlow(g,q.x,q.y,q.ang,t,K,1);g.restore()}
+ var VW={};
+ function lane(view,g,s){if(!on())return;var K=(g.getTransform?g.getTransform().a:2)||2,r,t=s.time||0;
+  if(frz&&DBG){r={a:frz.a,pu:frz.pu==null?-1:frz.pu,f:1}}else r=AD[view](s);
+  VW[view]=r;r.x=r.y=null;if(r.a<=.01&&r.pu<0)return;
+  /* patches and the truck are painted together, right after the ground: everything the game draws later (aircraft, bridges, loaders, pills, countdown box) is ABOVE them */
+  if(view==='gate'){var W=s.W,H=s.H,CX=s.CX,wall=s.stairs?118:154,ly=wall+22,
+    A={x:-10,y:wall+8,w:CX+6,h:28},B={x:CX-16,y:wall+8,w:32,h:H-wall-8};
+   var rt=cached('rt-gate'+wall,function(){var arc=arcPts(CX-14,ly+14,14,-1.5708,0,10),p=[[-40,ly],[CX-14,ly]].concat(arc.slice(1)).concat([[CX,H+44]]);return route(p)});
+   var q=r.pu>=0?rt.at(r.pu*rt.len):null,hp=q?halfPlane(q):null;
+   layers(g,K,'gA'+wall,A,false,11,r.a,r.f,K,hp);layers(g,K,'gB'+wall,B,true,12,r.a,r.f,K,hp);
+   if(q){r.x=q.x;r.y=q.y;plowIn(g,[A,B],q,t,K)}}
+  else if(view==='cargo'){var SW=s.SW,SH=s.SH,CX2=s.CX,B2={x:CX2-16,y:156,w:32,h:SH-156};
+   var rt2=cached('rt-cargo'+SH,function(){return route([[CX2,100],[CX2,SH+44]])});
+   var q2=r.pu>=0?rt2.at(r.pu*rt2.len):null,hp2=q2?halfPlane(q2):null;
+   layers(g,K,'cB'+SH,B2,true,21,r.a,r.f,K,hp2);
+   if(q2){r.x=q2.x;r.y=q2.y;plowIn(g,[B2],q2,t,K)}}
+  else{var sc=s.sc,B3={x:-10,y:sc.cy-17,w:s.SW+20,h:34},rt3=cached('rt-space'+Math.round(sc.cy)+'|'+s.SW,function(){return route([[s.SW+44,sc.cy],[-44,sc.cy]])});
+   var q3=r.pu>=0?rt3.at(r.pu*rt3.len):null,hp3=q3?halfPlane(q3):null;
+   layers(g,K,'sB'+Math.round(B3.h),B3,false,31,r.a,r.f,K,hp3);
+   if(q3){r.x=q3.x;r.y=q3.y;plowIn(g,[B3],q3,t,K)}}}
+ window.__snow={apply:apply,on:on,flakesOn:flakesOn,gate:gate,cargo:cargo,space:space,flakes:flakes,lane:lane,adapt:AD,animOK:animOK,view:function(v){return VW[v]},freeze:function(o){if(DBG)frz=o||null},_drawPlow:drawPlow,_masks:masks,_cacheSize:function(){return Object.keys(CA).length},
+  state:function(){return{on:on(),flakes:flakesOn(),level:level,reduced:reduced,lowBatt:lowBatt,lowEnd:lowEnd(),cfg:cfg,force:force}},
+  _layer:layer}
+})();</script>
 <script id="evr">/* v16: cargo event renderer (prototype engine, own scope) */
 (function(){
 // ===== Engine copied verbatim from the live game (index.html, read-only extract): Style-C silhouettes, wings, nacelles, propellers =====
@@ -954,7 +1239,7 @@ function drawCrew(g,x,y,k,bob){g.save();g.translate(x,y+(bob||0));g.scale(k,k);g
 
 // ===== Cargo terminal scene: warehouse + apron backdrop, one Gate (ramp) = one freighter + its loading choreography =====
 const BGC=new Map();
-function bgFor(P,res){const key=P.id+'@'+res;let cv=BGC.get(key);if(cv)return cv;cv=document.createElement('canvas');cv.width=SW*res;cv.height=SH*res;const g=cv.getContext('2d');g.scale(res,res);
+function bgFor(P,res){const SNW=!!(window.__snow&&__snow.on()),key=P.id+'@'+res+(SNW?'~w':'');let cv=BGC.get(key);if(cv)return cv;cv=document.createElement('canvas');cv.width=SW*res;cv.height=SH*res;const g=cv.getContext('2d');g.scale(res,res);
  g.fillStyle='#1c2435';g.fillRect(0,0,SW,SH);g.strokeStyle='#202a3d';g.lineWidth=1;for(let x=0;x<=SW;x+=40){g.beginPath();g.moveTo(x,0);g.lineTo(x,SH);g.stroke()}for(let y=0;y<=SH;y+=40){g.beginPath();g.moveTo(0,y);g.lineTo(SW,y);g.stroke()}
  // painted apron: stand box, lead-in line (as in the game), ramp number
  g.strokeStyle='#e8c13a';g.lineWidth=2;g.setLineDash([10,7]);g.beginPath();g.moveTo(CX,164);g.lineTo(CX,NOSEY-4);g.stroke();g.setLineDash([]);
@@ -974,6 +1259,7 @@ function bgFor(P,res){const key=P.id+'@'+res;let cv=BGC.get(key);if(cv)return cv
  // staging bay (units wait here) + hazard marks
  if(!P.forklift){g.strokeStyle='rgba(232,193,58,.55)';g.lineWidth=1.4;g.setLineDash([6,4]);rrect(g,6,153,92,36,5);g.stroke();g.setLineDash([]);
  g.fillStyle='rgba(232,193,58,.7)';g.font='700 8px system-ui,sans-serif';g.fillText('STAGING',10,163)}
+ if(SNW)try{__snow.cargo(g,SW,SH,res,CX,NOSEY,P)}catch(e){}
  BGC.set(key,cv);return cv}
 
 const SPT={x:52,y:174}; // staging exit
@@ -1023,7 +1309,8 @@ class Gate{
  itemU(it,lt){return(lt-it.t0)/it.dur}
  // ---- draw ----
  draw(g,time,opt){opt=opt||{};const P=this.P,G=this.G,lt=this.loadTime(),alpha=this.phase==='in'?ease(this.tau/this.D.in):this.phase==='out'?1-ease(clamp((this.tau/this.D.out-.84)/.16,0,1)):this.phase==='gap'?0:1,dr=this.doors();
-  g.drawImage(this.bg,0,0,SW,SH);
+  g.drawImage(this.bg=bgFor(this.P,this.res),0,0,SW,SH); // cached lookup per frame so the snow flag can flip live
+  try{if(window.__snow&&__snow.on())__snow.lane('cargo',g,{ph:this.phase,tau:this.tau,D:this.D,time,SW,SH,CX})}catch(e){}
   if(!P.forklift)this.drawStaging(g,lt);
   const pend=[],top=[],tugs=[],loaded=[];
   for(const it of this.items){const u=lt>=1e8?2:lt<0?-1:this.itemU(it,lt);
@@ -2313,6 +2600,7 @@ function drawEnv(g,geo,ti,gi,time){
  const stairs=TERMS[ti].stairs;
  g.fillStyle='#1c2435';g.fillRect(0,0,W,H);
  g.fillStyle='#202a3d';for(let y=160;y<H;y+=60)g.fillRect(0,y,W,1);for(let x=0;x<W;x+=80)g.fillRect(x,160,1,H);
+ try{if(!(geo&&geo.noSnow)&&window.__snow&&__snow.on())__snow.gate(g,W,H,stairs,CX)}catch(e){}
  g.fillStyle='#e8c13a';g.fillRect(CX-1,164,2,H-164);g.fillRect(CX-18,NOSEY-16,36,2); // lead-in line + stop bar
  if(!stairs){
   g.fillStyle='#2b374f';g.fillRect(0,0,W,150);g.fillStyle='#34415c';for(let x=0;x<W;x+=40)g.fillRect(x,0,1,150);
@@ -2526,6 +2814,7 @@ function drawGate(g,time){
  if(VS.phase==='rare'&&RARE.cur&&RARE.cur.t===t&&RARE.cur.g===gi){RARE.cur.draw(g,time);drawFX(g);return} // v18 hidden plane scene
  drawEnv(g,geo||{bx:150,chairs:[]},t,gi,time);
  if(!geo){g.fillStyle='rgba(11,18,32,.6)';g.fillRect(0,160,W,H-160);g.fillStyle='#cfe0ff';g.font='bold 18px sans-serif';g.textAlign='center';g.fillText('Gate not built yet',CX,380);g.font='13px sans-serif';g.fillStyle='#8aa0c0';g.fillText('Buy it with the button above',CX,404);g.textAlign='left';return}
+ try{if(window.__snow&&__snow.on())__snow.lane('gate',g,{ph:VS.phase,tau:VS.tau,dur:VS.dur,timer:VS.timer,gapEl:VS.gapEl||0,wait:tugTL().wait,hold:V4H,stairs:!!TERMS[t].stairs,time,W,H,CX})}catch(e){}
  const plan=VS.plan,fade=VS.fade,ds=depState(geo),figs=PAXFIG.on,K=(g.getTransform?g.getTransform().a:0)||2;
  const tauAbs=VS.phase==='board'||VS.phase==='taxi'?VS.tau*VS.ps:VS.dur*VS.ps;
  const sf=clamp(tauAbs/plan.DT,0,plan.steps-1),s0=Math.floor(sf),s1=Math.min(s0+1,plan.steps-1),fr=sf-s0;
@@ -2564,6 +2853,7 @@ function drawGate(g,time){
  VS.stats={seated,line,bridge,aboard,waiting,label:plan.LS[s0]<0?'gate opening':lastQ.label};
  const na=nextPlaneIn();if(na!=null){const tx=fmtArrive(na);if(ds.cdBig>0)cdBox4(g,tx,ds.cdBig);if(ds.cdSmall>0)cdPill4(g,tx,ds.cdSmall)}
  if(geo&&geo.ti>0&&VS.phase!=='rare')gsSpots(geo,gsP,time,g);else GSPOTS.length=0;fdDraw(g,geo,time,ds);deskDraw(g,geo,time);
+ try{if(window.__snow){__snow.flakes(g,W,H,time,TERMS[t].stairs?118:154,'gate')}}catch(e){}
  drawFX(g)
 }
 let vLast=0,vTime=0,lastRaf=0;
@@ -2926,7 +3216,7 @@ function nextPopup(){if(!$('adScr').classList.contains('hide'))return;
  if(S.lfPop&&lfShowPop())return;if(S.rxPop&&rxShowPop())return;
  const st=dailyState();if(st.claimable&&S.dailyShown!==todayStr()){S.dailyShown=todayStr();save();showPopup('daily',dailyHTML());return}
  if(evEndPrompt())return;
- if(popKind&&popKind!=='daily')closePopup()}
+ if(popKind&&popKind!=='daily'&&popKind!=='spNudge')closePopup()}
 function updateGateInfo(){ // clean gate view: only the legend popup content lives here
  const el=$('legend'),ib=$('infoBtn');if(!el)return;
  const {t,g}=S.sel,pi=S.g[t][g];
@@ -4075,7 +4365,7 @@ function v18Render(){
 //   {"frames":{"beta":{"end":"2027-01-31T23:59:59-05:00"},"week1":{"end":"2027-02-07T23:59:59-05:00"}}}
 // Remote values override the constants below (fields: start / end, ISO date strings or null). No file / offline / bad JSON -> the constants (or the last good cached file) apply.
 // Or change the constants here in the next build. Times are trusted from the device clock (cosmetic only; a server can harden this later, #66).
-const BETA_TESTER_START='2026-10-05T00:00:00-04:00',BETA_TESTER_END=null,WEEK1_START='2026-10-06T00:00:00-04:00',WEEK1_END=null; // epoch ms or ISO string; END null = still open
+const BETA_TESTER_START='2026-10-05T00:00:00-04:00',BETA_TESTER_END='2026-10-26T17:30:00-04:00',WEEK1_START='2026-10-06T00:00:00-04:00',WEEK1_END='2026-10-26T17:30:00-04:00'; // epoch ms or ISO string; END null = still open
 const CM_REMOTE_URL='https://idlegamesusa.github.io/Idle-Airport/remote-config.json',CM_RC_KEY='idleAirport.rcfg';
 const CM={beta:{s:BETA_TESTER_START,e:BETA_TESTER_END,items:['frm_beta','ttl_beta'],label:'Beta Tester',frame:'Circuit Board',endTxt:'public launch'},week1:{s:WEEK1_START,e:WEEK1_END,items:['frm_week1','ttl_week1'],label:'Founding Pilot',frame:'Racing Stripes',endTxt:'the end of launch week'}};
 const CM_DEF={};for(const k in CM)CM_DEF[k]={s:CM[k].s,e:CM[k].e};
@@ -4092,7 +4382,7 @@ function cmGoal(x){const k=x.cm,c=CM[k],d=cmDates(k),o=owns(x.id),st=cmState(k);
  const what=k==='beta'?'Awarded to everyone who plays Idle Airport during the closed beta, from the start of the test until public launch.':'Awarded to everyone who plays from Oct 6, 2026 through the end of the first week after public launch (beta testers earn it too).';
  const stx=st==='open'?' <b style="color:var(--acc)">Open now: just play to earn it.</b>':st==='soon'?' Opens on '+cmFmt(cmTime(c.s))+'.':st==='closed'?' <span class="sm">This window has closed.</span>':' <span class="sm">The dates are not set yet.</span>';
  return{text:what+' It comes with the “'+c.label+'” title.'+(d?' Window: <b>'+d+'</b>.':'')+(o?'':stx),cur:null}}
-function cmApplyRc(o){for(const k in CM){CM[k].s=CM_DEF[k].s;CM[k].e=CM_DEF[k].e}
+function cmApplyRc(o){try{if(window.__snow)__snow.apply(o)}catch(e){}for(const k in CM){CM[k].s=CM_DEF[k].s;CM[k].e=CM_DEF[k].e}
  try{const f=o&&o.frames;if(!f||typeof f!=='object')return false;for(const k in CM){const r=f[k];if(!r||typeof r!=='object')continue;
   for(const [fld,key] of [['start','s'],['end','e']])if(Object.prototype.hasOwnProperty.call(r,fld)){const v=r[fld];if(v===null||(typeof v==='string'&&isFinite(Date.parse(v)))||(typeof v==='number'&&isFinite(v)))CM[k][key]=v}}
   return true}catch(e){return false}}
@@ -4339,7 +4629,7 @@ passEvent({id:'spaceport-2026-10',name:'Space Pass',theme:PASS_THEME_SPACE,alt:{
  P:[{it:'ttl_spcrew',tk:15},{min:15},{tk:10},{boost:30},{min:20},{tk:15},{it:'cap_patch',tk:10},{tk:15},{boost:30},{it:'frm_nebula',tk:15},{tk:20},{min:40},{boost:30},{tk:20},{it:'out_reddust',tk:15},{min:50},{tk:25},{it:'gl_ion'},{tk:25},{boost:30},{it:'ttl_navigator',tk:20},{tk:25},{min:60},{skin:'aurora'},{tk:30},{boost:30},{tk:30},{it:'cap_comet',tk:30},{min:90},{it:'frm_orbit',it2:'ttl_commander',tk:50}],
  preview:[{tier:30,big:1},{tier:28},{tier:24}],show:{tier:30}});
 /* November 2026 Spaceport (Nov 16-22): Michael approved Nov 12 ("swap the not-ready items for other outfits or cash"). Fewer tickets/boosts, more income + glamour. */
-passEvent({id:'spaceport-2026-11',ver:'sp-2026-11.1',def:1,name:'Space Pass',theme:PASS_THEME_SPACE,alt:{f:30,p:60},
+passEvent({id:'spaceport-2026-11',ver:'sp-2026-11.1',name:'Space Pass',theme:PASS_THEME_SPACE,alt:{f:30,p:60},
  items:[
   {id:'ttl_novacrew',slot:'title',name:'Nova Crew',r:2,src:'Space Pass Nov 2026 · Premium tier 1'},
   {id:'out_starlight',slot:'outfit',name:'Starlight Flight Suit',r:2,kind:'jacket',col:'#e9f3ff',lap:'#bcd6f2',trim:'#5fd4ff',src:'Space Pass Nov 2026 · Premium tier 3'},
@@ -4368,6 +4658,62 @@ passEvent({id:'spaceport-2026-11',ver:'sp-2026-11.1',def:1,name:'Space Pass',the
     {it:'ttl_gtycoon'},{min:150},{inc:20},{skin:'nebula'},{min:180},{it:'out_flightcrew'},{perm:5},{it:'frm_supernova',min:240},{min:300,tk:25},{skin:'celestial',it:'ttl_splegend'}],
  preview:[{tier:30,big:1,sub:'Exclusive skin'},{tier:28,sub:'Animated frame'},{sum:'perm'}],
  show:{tier:30,title:'Celestial Gold Shuttle',text:'Exclusive solid-gold skin for every shuttle on your pads<br>+ “Spaceport Legend” title'}});
+/* ===== FROST PASS — December 2026 Spaceport (spaceport-2026-12, Dec 14 7 AM – Dec 20 7 AM ET, claim to Dec 21 7 AM) =====
+   DRAFT. Not applied to any live file. Insert inside the EVENT PASS DATA block, after the November passEvent(...), and move def:1 here.
+   Same 30 tiers, same colonist thresholds (PASS_TH), same cash / income / ticket / boost values on the SAME tiers as November.
+   ONLY the cosmetics are new. Every cosmetic is a recolour/variant of an existing renderer (no new client code):
+     caps    kind sp_moon / sp_patch / sp_astro / sp_comet / sp_hood      visors  kind sp_visor
+     outfits kind jacket                                                  frames  generic colour ring (col) or dashed stripe ring (stripe) — static
+     shuttle skins = livery colours a / b / c                             titles  text
+   The 10 original-prize ("leg") slots on the free lane are replaced by the new winter items (it:...).               */
+passEvent({id:'spaceport-2026-12',ver:'sp-2026-12.1',def:1,name:'Frost Pass',
+ theme:{accent:'#bfe9ff',accent2:'#5aa8ff',hero:['#1b4a8a','#0f2a5c','#07132e'],lane:'#5a9be0',laneBg:['#1a3568','#0d1b3b']},
+ alt:{f:30,p:60},
+ items:[
+  /* ---- Premium lane ---- */
+  {id:'ttl_frostcrew',slot:'title',name:'Frost Crew',r:2,src:'Frost Pass Dec 2026 · Premium tier 1'},
+  {id:'out_snowdrift',slot:'outfit',name:'Snowdrift Flight Suit',r:2,kind:'jacket',col:'#f4fbff',lap:'#cfe7ff',trim:'#7ac8ff',src:'Frost Pass Dec 2026 · Premium tier 3'},
+  {id:'cap_candycane',slot:'cap',name:'Candy Cane Cap',r:2,kind:'sp_patch',sk:'patch',col:'#d6322e',trim:'#ffffff',src:'Frost Pass Dec 2026 · Premium tier 6'},
+  {id:'cap_northhalo',slot:'cap',name:'Northern Halo Helmet',r:3,kind:'sp_comet',sk:'comet',col:'#eaf9ff',trim:'#59e0c8',src:'Frost Pass Dec 2026 · Premium tier 7'},
+  {id:'frm_candycane',slot:'frame',name:'Candy Cane Frame',r:3,stripe:1,col:['#ffffff','#d6322e'],src:'Frost Pass Dec 2026 · Premium tier 10'},
+  {id:'gl_fireside',slot:'glasses',name:'Fireside Glow Visor',r:2,kind:'sp_visor',sk:'visor',col:'#ffe9d4',lens:['#ffd9a0','#ff6a3d'],src:'Frost Pass Dec 2026 · Premium tier 13'},
+  {id:'gl_borealis',slot:'glasses',name:'Borealis Visor',r:3,kind:'sp_visor',sk:'visor',col:'#e9f7f2',lens:['#6dffd0','#7a4dff'],src:'Frost Pass Dec 2026 · Premium tier 15'},
+  {id:'out_yuletide',slot:'outfit',name:'Yuletide Commander Coat',r:3,kind:'jacket',col:'#b8232c',lap:'#ffffff',trim:'#f2c94c',src:'Frost Pass Dec 2026 · Premium tier 17'},
+  {id:'cap_snowflakehood',slot:'cap',name:'Snowflake Hood',r:3,kind:'sp_hood',sk:'hood',col:'#e8f4ff',trim:'#7ac8ff',src:'Frost Pass Dec 2026 · Premium tier 20'},
+  {id:'ttl_wintertycoon',slot:'title',name:'Winter Tycoon',r:3,src:'Frost Pass Dec 2026 · Premium tier 21'},
+  {id:'out_evergreen',slot:'outfit',name:'Evergreen Flight Suit',r:3,kind:'jacket',col:'#1f7a4d',lap:'#2fa76a',trim:'#f5e6a8',src:'Frost Pass Dec 2026 · Premium tier 26'},
+  {id:'frm_crystalfrost',slot:'frame',name:'Crystal Frost Frame',r:3,col:['#7fe9ff','#6a5cff'],src:'Frost Pass Dec 2026 · Premium tier 28'},
+  {id:'ttl_winterlegend',slot:'title',name:'Winter Legend',r:3,src:'Frost Pass Dec 2026 · Premium tier 30'},
+  /* ---- Free lane ---- */
+  {id:'cap_frostcap',slot:'cap',name:'Frost Cap',r:1,kind:'sp_moon',sk:'moon',col:'#e6f4ff',trim:'#8fd3ff',src:'Frost Pass Dec 2026 · Free tier 1'},
+  {id:'gl_snowline',slot:'glasses',name:'Snowline Visor',r:2,kind:'sp_visor',sk:'visor',col:'#f4f9ff',lens:['#e3f7ff','#6fb6e8'],src:'Frost Pass Dec 2026 · Free tier 4'},
+  {id:'cap_blizzardpatch',slot:'cap',name:'Blizzard Patch Cap',r:2,kind:'sp_patch',sk:'patch',col:'#dce9f7',trim:'#3a86ff',src:'Frost Pass Dec 2026 · Free tier 6'},
+  {id:'cap_snowbound',slot:'cap',name:'Snowbound Helmet',r:3,kind:'sp_astro',sk:'astro',col:'#f4f9ff',trim:'#2f8fe8',src:'Frost Pass Dec 2026 · Free tier 7'},
+  {id:'frm_snowfall',slot:'frame',name:'Snowfall Frame',r:3,col:['#ffffff','#8ec9f2'],src:'Frost Pass Dec 2026 · Free tier 10'},
+  {id:'ttl_snowwalker',slot:'title',name:'Snow Walker',r:1,src:'Frost Pass Dec 2026 · Free tier 12'},
+  {id:'cap_hollyhood',slot:'cap',name:'Holly Hood',r:2,kind:'sp_hood',sk:'hood',col:'#1f6b45',trim:'#e63946',src:'Frost Pass Dec 2026 · Free tier 15'},
+  {id:'gl_glacier',slot:'glasses',name:'Glacier Visor',r:2,kind:'sp_visor',sk:'visor',col:'#e4f0fb',lens:['#aee6ff','#2c6fd6'],src:'Frost Pass Dec 2026 · Free tier 18'},
+  {id:'ttl_winterdreamer',slot:'title',name:'Winter Dreamer',r:2,src:'Frost Pass Dec 2026 · Free tier 21'},
+  {id:'ttl_frostfounder',slot:'title',name:'Frost Founder',r:3,src:'Frost Pass Dec 2026 · Free tier 24'},
+  {id:'out_alpine',slot:'outfit',name:'Alpine Patrol Jacket',r:2,kind:'jacket',col:'#3f6fb5',lap:'#e8f1ff',trim:'#ffffff',src:'Frost Pass Dec 2026 · Free tier 25'},
+  {id:'cap_wintersun',slot:'cap',name:'Winter Star Cap',r:3,kind:'sp_moon',sk:'moon',col:'#ffd86b',trim:'#e8f6ff',src:'Frost Pass Dec 2026 · Free tier 28'},
+  {id:'ttl_frostgrad',slot:'title',name:'Frost Graduate',r:2,src:'Frost Pass Dec 2026 · Free tier 30'},
+  /* ---- Ranks prizes (see RANKPRIZE_EV) ---- */
+  {id:'ttl_polarcaptain',slot:'title',name:'Polar Captain',r:3,src:'Frost Pass · Ranks #1 at event end'},
+  {id:'cap_polarcrown',slot:'cap',name:'Polar Crown Helmet',r:3,kind:'sp_astro',sk:'astro',col:'#ffe9a8',trim:'#ffffff',src:'Frost Pass · Ranks top 10 at event end'},
+  {id:'ttl_frosttop100',slot:'title',name:'Frost Top 100',r:2,src:'Frost Pass · Ranks top 100 at event end'}],
+ skins:{
+  auroraice:{name:'Aurora Ice Livery',a:'#5be3d0',b:'#7a5cff',c:'#eafffb',sub:'Shuttle livery'},
+  glacierprime:{name:'Glacier Prime Shuttle',a:'#6fdcff',b:'#0a2860',c:'#ffffff',sub:'Exclusive winter shuttle skin'}},
+ /* tier:   1        2        3         4         5        6         7        8        9        10       ... same cash / income / ticket / boost values as November */
+ F:[{it:'cap_frostcap'},{min:15},{inc:10},{it:'gl_snowline'},{min:20},{it:'cap_blizzardpatch'},{it:'cap_snowbound'},{min:30},{perm:2},{it:'frm_snowfall'},
+    {min:40},{it:'ttl_snowwalker'},{inc:10},{min:45},{it:'cap_hollyhood'},{tk:15},{min:60},{it:'gl_glacier'},{perm:3},{min:75},
+    {it:'ttl_winterdreamer'},{boost:30},{min:90},{it:'ttl_frostfounder'},{it:'out_alpine'},{min:120},{tk:15},{it:'cap_wintersun',min:120},{min:150},{it:'ttl_frostgrad'}],
+ P:[{it:'ttl_frostcrew',inc:20},{min:30},{it:'out_snowdrift'},{perm:3},{min:45},{it:'cap_candycane'},{it:'cap_northhalo'},{min:60},{inc:20},{it:'frm_candycane'},
+    {min:75},{perm:3},{it:'gl_fireside'},{min:90},{it:'gl_borealis'},{min:100},{it:'out_yuletide'},{perm:4},{min:120},{it:'cap_snowflakehood'},
+    {it:'ttl_wintertycoon'},{min:150},{inc:20},{skin:'auroraice'},{min:180},{it:'out_evergreen'},{perm:5},{it:'frm_crystalfrost',min:240},{min:300,tk:25},{skin:'glacierprime',it:'ttl_winterlegend'}],
+ preview:[{tier:30,big:1,sub:'Exclusive skin'},{tier:24,sub:'Shuttle skin'},{sum:'perm'}],
+ show:{tier:30,title:'Glacier Prime Shuttle',text:'Exclusive winter skin for every shuttle on your pads<br>+ “Winter Legend” title'}});
 /* ===== /EVENT PASS DATA ===== */
 /* TRAINS cosmetics: reuse the existing pilot dresser kinds (no new art pipeline). trm = train milestone track (pl|px|lv), trt = tiers claimed needed */
 const TR_ITEMS=[
@@ -6764,7 +7110,7 @@ function cgpAnimFrame(ts){cgpRAF=0;var vc=document.getElementById('vCargo');if(!
  var dt=cgpLastTs?Math.min(.05,(ts-cgpLastTs)/1000):.016;cgpLastTs=ts;var c=cgpEnsure();if(!c)return;var i=c.sel,g=cv.getContext('2d');g.setTransform(2,0,0,2,0,0);
  if(c.un[i]){var gt=cgpGateFor(i);cgpWildRoll(i,gt);
   if(cgpWild.gate&&cgpWild.ramp===i){if(cgpWild.gate.cyc>cgpWild.startCyc){cgpWild.gate=null;cgpWild.ramp=-1;renderCargo()}else gt=cgpWild.gate}
-  if(gt){var rem=dt;while(rem>1e-6){var st=Math.min(.1,rem);gt.update(st);rem-=st}gt.draw(g,ts/1000);cgpPill(g,i,cgpProg(gt));
+  if(gt){var rem=dt;while(rem>1e-6){var st=Math.min(.1,rem);gt.update(st);rem-=st}gt.draw(g,ts/1000);try{if(window.__snow)__snow.flakes(g,EVR.SW,EVR.SH,ts/1000,150,'cargo')}catch(e){}cgpPill(g,i,cgpProg(gt));
   var lt=document.getElementById('cgpLoadTxt');if(lt){var pr=cgpProg(gt),ph=gt.phase,txt=ph==='load'?('Loading · '+Math.round(pr*100)+'% of load on board'):ph==='hold'?'Loaded · doors closing, ready to depart':ph==='out'?'Departing · fully loaded freighter leaving':ph==='gap'?'Ramp clear · next freighter inbound':'Freighter taxiing in';if(lt._t!==txt){lt._t=txt;lt.textContent=txt}}}}
  else cgpDrawLocked(g,i);
  cgpRAF=requestAnimationFrame(cgpAnimFrame)}
@@ -7083,7 +7429,7 @@ const PADS=[
  {ship:'pebblehawk',dest:'Jupiter · Ganymede',open:570},{ship:'marigold',dest:'Saturn · Titan',open:1200},{ship:'driftwing',dest:'Saturn · Enceladus',open:2300},
  {ship:'sundial',dest:'Uranus',open:3900},{ship:'tidecaller',dest:'Neptune',open:6000},{ship:'orchard',dest:'Pluto',open:8900},{ship:'aurelian',dest:'Kepler-452b',open:13000,fin:true}];
 const TIERS=[16,100,300,800,1600,3000,5000,8000,12000,20000],TPRIZE=['cap_mooncap','gl_mission','cap_astro','frm_starfield','ttl_moonwalker','cap_icehood','gl_deepblue','ttl_kdreamer','ttl_founder','cap_goldmoon'];
-const PADPRIZE={1:['ttl_marswalker'],4:['frm_ringed'],8:['ttl_pluto','frm_farlight'],9:['frm_earthseeker']},RANKPRIZE=[[1,['ttl_kcaptain','cap_goldmoon']],[10,['cap_goldmoon']],[100,['ttl_sp100']]];
+const PADPRIZE={1:['ttl_marswalker'],4:['frm_ringed'],8:['ttl_pluto','frm_farlight'],9:['frm_earthseeker']},RANKPRIZE=[[1,['ttl_kcaptain','cap_goldmoon']],[10,['cap_goldmoon']],[100,['ttl_sp100']]],RANKPRIZE_EV={'spaceport-2026-12':[[1,['ttl_polarcaptain','cap_polarcrown']],[10,['cap_polarcrown']],[100,['ttl_frosttop100']]]};
 const pName=id=>(typeof IT!=='undefined'&&IT[id])?IT[id].name:id;
 function spGrant(ids){const got=[];try{ids.forEach(id=>{if(grantItem(id))got.push(id)});if(got.length){try{pilotPersist()}catch(e){}try{save&&0}catch(e){}if(window._ui)toast('New pilot item: '+got.map(pName).join(', '))}}catch(e){}return got}
 let ST=null,sel=0,tab='pad',raf=0,lastT=0;
@@ -7116,11 +7462,12 @@ const toScreen=(sc,x,y)=>({x:sc.Dx-(y-sc.Dy),y:sc.Dy+(x-sc.Dx)}); // F (nose up)
 // ---------- caches (background + ship sprites, device-pixel sized) ----------
 const CACHE={};
 function canvasFor(w,h,k){const c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);const g=c.getContext('2d');g.setTransform(k,0,0,k,0,0);return[c,g]}
-function bgFor(i,k){const key='bg'+i+'|'+k;if(CACHE[key])return CACHE[key];const sc=scene(i),[c,g]=canvasFor(SW,sc.Hc,k);
+function bgFor(i,k){const SNW=!!(window.__snow&&__snow.on()),key='bg'+i+'|'+k+(SNW?'~w':'');if(CACHE[key])return CACHE[key];const sc=scene(i),[c,g]=canvasFor(SW,sc.Hc,k);
  g.save();g.beginPath();g.rect(0,0,SW,sc.Hc);g.clip();
- const ti=Math.max(0,TERMS.findIndex(t=>!t.stairs)),geo={wa:sc.F.wa,chairs:sc.F.chairs,stairs:false,bx:sc.bx,trunk:sc.F.trunk};
+ const ti=Math.max(0,TERMS.findIndex(t=>!t.stairs)),geo={wa:sc.F.wa,chairs:sc.F.chairs,stairs:false,bx:sc.bx,trunk:sc.F.trunk,noSnow:true};
  drawEnv(g,geo,ti,i,0);
  g.fillStyle='#1c2435';g.fillRect(0,158,SW,sc.Hc-158);g.fillStyle='#202a3d';for(let y=200;y<sc.Hc;y+=60)g.fillRect(0,y,SW,1);for(let x=0;x<SW;x+=80)g.fillRect(x,158,1,sc.Hc);
+ if(SNW)try{__snow.space(g,SW,sc.Hc,TY,sc,k)}catch(e){}
  g.fillStyle='#e8c13a';g.fillRect(0,sc.cy-1,SW,2);g.fillRect(sc.nx+8,sc.cy-18,2,36); // lead-in line along the terminal + stop bar at the nose
  g.fillStyle='rgba(232,193,58,.5)';for(let x=12;x<SW;x+=26)g.fillRect(x,162,12,1.5);
  g.fillStyle='#2b374f';g.fillRect(SW-210,1,208,17);g.fillStyle='#cfe0ff';g.font='bold 13px sans-serif';g.textAlign='right';g.fillText('SPACEPORT · PAD '+(i+1),SW-8,14);g.textAlign='left';
@@ -7153,6 +7500,7 @@ function drawPad(now){const cv=$s('sp_cv');if(!cv)return;const i=sel,sc=scene(i)
  const g=cv.getContext('2d');g.setTransform(1,0,0,1,0,0);g.drawImage(bgFor(i,k),0,0);g.setTransform(k,0,0,k,0,0);const time=now/1000;
  if(locked){g.globalAlpha=.45;g.drawImage(shipFor(i,k,true),0,0,SW,sc.Hc);g.globalAlpha=1;g.fillStyle='rgba(8,14,28,.72)';g.fillRect(SW/2-90,sc.cy-16,180,32);g.fillStyle='#cfe0ff';g.font='bold 12px sans-serif';g.textAlign='center';g.fillText('Opens at '+nf(PADS[i].open)+' colonists',SW/2,sc.cy+4);g.textAlign='left';return}
  const r=rt(i),P=r.plan,u=p.ph==='arrive'?clamp(p.t/TA,0,1):p.ph==='depart'?clamp(p.t/TDEP,0,1):0;
+ try{if(window.__snow&&__snow.on())__snow.lane('space',g,{ph:p.ph,t:p.t,bt:r.tau,bdur:r.dur,TA,THOLD,TDEP,TGAP,sc:{nx:sc.nx,cy:sc.cy,L:sc.g.L*sc.s},SW,time})}catch(e){}
  let dx=0;if(p.ph==='arrive')dx=-(SW+sc.g.L*sc.s)*Math.pow(1-u,2.2);else if(p.ph==='depart')dx=(SW+sc.g.L*sc.s+30)*V4eio(u);else if(p.ph==='gap')dx=1e4;
  const fade=p.ph==='arrive'?V4ss(clamp((u-.6)/.4,0,1)):p.ph==='board'?1:p.ph==='hold'?1-V4ss(clamp(p.t/(THOLD*.8),0,1)):0; // roof cut away for boarding, back on before the taxi
  const ext=p.ph==='board'?1:p.ph==='hold'?1-V4ss(clamp(p.t/.9,0,1)):p.ph==='arrive'?(u>=1?1:0):0;
@@ -7171,6 +7519,7 @@ function drawPad(now){const cv=$s('sp_cv');if(!cv)return;const i=sel,sc=scene(i)
  for(const [j,o] of term)if(inB(o))drawFig(g,P,j,o.x,o.y,sc.F.wr,time,false,k,sc.F.wr<3.2,1);
  if(ext>0)drawAccess(g,sc,ext);
  for(const [j,o] of term){if(inB(o))continue;if(o.k===0)drawFig(g,P,j,o.x,o.y,sc.F.wr,time,true,k,sc.F.wr<3.2,1);else drawFig(g,P,j,o.x,o.y,sc.F.wr,time,false,k,sc.F.wr<3.2,1)}
+ try{if(window.__snow)__snow.flakes(g,SW,sc.Hc,time,TY,'space')}catch(e){}
  window.__spFrame={pad:i+1,ph:p.ph,bd:p.bd,lobby:term.length,aboardWalking:ab.length,seated:sts.length,roof:+(1-fade).toFixed(2),dx:Math.round(dx),N:P.N}}
 function drawAccess(g,sc,ext){const x1=sc.Dx,y1=sc.Dy;g.save();g.globalAlpha=ext;
  if(sc.small){const L0=sc.stL||30,yTop=y1-L0;if(yTop>TY+6){g.lineCap='butt';g.fillStyle='rgba(0,0,0,.3)';g.fillRect(x1-5,TY+6,15,yTop-TY-6);g.strokeStyle='#7c8aa3';g.lineWidth=15;g.beginPath();g.moveTo(x1,TY);g.lineTo(x1,yTop+1);g.stroke();g.strokeStyle='#cdd6e6';g.lineWidth=11;g.beginPath();g.moveTo(x1,TY);g.lineTo(x1,yTop+1);g.stroke();g.strokeStyle='rgba(60,72,98,.35)';g.lineWidth=1;for(let y=TY+8;y<yTop-2;y+=6){g.beginPath();g.moveTo(x1-5,y);g.lineTo(x1+5,y);g.stroke()}} /* Oct 30: covered walkway from the gate to the airstair top (pax no longer cross open apron / wings) */
@@ -7205,7 +7554,7 @@ async function spLbFetch(force){const d=spDef();if(!d||d.off||SPLB.busy)return;i
  try{const N=window.IA_NET;if(!N){SPLB.err='offline';return}try{if(window.__rkPush)await window.__rkPush(true)}catch(e){}
   const r=await N.call('board',{board:'ev:'+d.id});if(r&&r.ok){SPLB.id=d.id;SPLB.top=Array.isArray(r.top)?r.top:[];SPLB.me=r.me||null;SPLB.total=r.total||0;SPLB.err='';if(ST&&SPLB.me&&SPLB.me.rank>0){ST.lbRank=SPLB.me.rank;save()}}else SPLB.err=r&&r.reason||'offline'}
  catch(e){SPLB.err='offline'}finally{SPLB.at=Date.now();SPLB.busy=false;if(tab==='rank')renderRanks(true)}}
-function spRankPrize(){if(!ST||(ST.prz||(ST.prz={})).rank)return;const me=ST.lbRank|0;if(!me)return;ST.prz.rank=me;const R=RANKPRIZE.find(r=>me<=r[0]);if(R)spGrant(R[1]);save()}
+function spRankPrize(){if(!ST||(ST.prz||(ST.prz={})).rank)return;const me=ST.lbRank|0;if(!me)return;ST.prz.rank=me;const R=(RANKPRIZE_EV[ST.eid]||RANKPRIZE).find(r=>me<=r[0]);if(R)spGrant(R[1]);save()}
 function renderRanks(fromFetch){if(!ST)return;const el=$s('sp_lb');if(!el)return;if(!fromFetch)spLbFetch(false);
  if(spPh()==='claim'||spPh()==='closed')spRankPrize();
  const uid=window.IA_NET&&window.IA_NET.uid,lab=ix=>ix===0?'Kepler Captain + Gold Moon Cap':ix<10?'Gold Moon Cap':'Spaceport Top 100';
@@ -7408,8 +7757,51 @@ function ppSkinOn(){const m=ppMain(),s=m.spSkins||{};if(m.spSkinOn==='none')retu
  return m.spSkin&&m.spSkin.own&&m.spSkin.on?'aurora':''}
 function ppSkinSet(k){const m=ppMain();if(k!=='none'&&!((m.spSkins||{})[k]||(k==='aurora'&&m.spSkin&&m.spSkin.own)))return false;m.spSkinOn=k;if(m.spSkin)m.spSkin.on=k==='aurora'?1:0;ppSkinFlush();save();PASS.render();return true}
 function ppSkinLiv(id){const k=ppSkinOn(),sk=k&&PASS_SKINS[k];if(!sk)return null;return Object.assign({},shipGeo(id).def.liv,{a:sk.a,b:sk.b},sk.c?{c:sk.c}:{},sk.gold?{gold:1}:{},{sk:k})}
+/* ---- Premium nudge (Nov 16 2026, Michael): ONE pop-up per event when the event goes live, for players who do not own that event's Premium.
+   EVENT-AGNOSTIC: name, theme colours, top-3 preview and product all come from the event's own passEvent data / ppProd(). Optional per-event
+   overrides in passEvent: nudge:{off:1} (no pop-up for that event), nudge:{line:'...'} (replaces the "Unlock every premium reward" line).
+   Due when ALL hold: phase 'live' · the event has a Premium product (ppProd()) · this event's Premium is not owned · m.spNudge[eventId] not set.
+   m.spNudge[eventId] = {at: shown time, a: 'view'|'later'|'seen'} lives in the main save, so it is shown once per event id (also across reinstalls with a cloud save).
+   Queueing (wiring after this block): only on a calm screen = no popup (name box, welcome-back/offline, daily reward, event-end, confirm), no ad,
+   no tutorial, no rate-us card, nothing pending. It never opens the purchase itself: "View Pass" opens the Spaceport Pass tab. */
+const ppT=(k,v)=>{try{if(typeof tr29==='function')return tr29(k,v)}catch(e){}return v?String(k).replace(/\{(\w+)\}/g,(_,q)=>v[q]!=null?v[q]:''):k};
+function ppNgId(){try{const d=spDef();return d&&!d.off&&d.id||''}catch(e){return''}}
+function ppNudgeDue(){try{if(spPh()!=='live')return false;const id=ppNgId(),m=mainS();if(!id||!m||!ppProd())return false;
+  if(m.spNudge&&typeof m.spNudge==='object'&&m.spNudge[id])return false;if(!ST)load();if(!ST||ST.eid!==id)return false;
+  const E=ppEv();if(E.nudge&&E.nudge.off)return false;return !ppS().prem}catch(e){return false}}
+function ppNudgeMark(how){const id=ppNgId(),m=mainS();if(!id||!m)return;let o=m.spNudge;if(!o||typeof o!=='object'||Array.isArray(o))o=m.spNudge={};
+  const r=o[id]&&typeof o[id]==='object'?o[id]:(o[id]={at:Date.now()});if(how)r.a=how;const k=Object.keys(o);if(k.length>8)k.slice(0,k.length-8).forEach(x=>delete o[x]);save()}
+/* price only when Google Play returned one (right currency); the web/test copy shows the built-in test price */
+function ppNgPrice(){const id=ppProd();if(id&&ppPr[id])return ppPr[id];const N=window.IdleNative;return N&&N.isNative?'':SPP.PRICE.prem}
+function ppNudgeHTML(){const E=ppEv(),th=E.theme||{},nm=E.name||'Space Pass',d=spDef()||{},pr=ppNgPrice(),T=ppTier(),pl=SPP.P.slice(0,T).filter(Boolean).length;
+  let left='';try{if(d.end&&typeof spDur==='function')left=spDur(d.end-spNow())}catch(e){}
+  const v={'--epA':th.accent||'#ffd45a','--epA2':th.accent2||'#f2a516','--epH1':(th.hero||[])[0]||'#5b2ea6','--epH2':(th.hero||[])[1]||'#24135a','--epH3':(th.hero||[])[2]||'#0d0f2e'};
+  const st=Object.keys(v).map(k=>k+':'+v[k]).join(';');
+  return'<div class="epNg" style="'+st+'"><div class="epHero"><div class="epStars"></div><span class="epRib">'+ppT('★ EVENT LIVE NOW')+'</span><h3>'+nm+' <em>'+ppT('Premium')+'</em></h3>'+
+   '<p>'+(left?ppT('Premium rewards are here · event ends in {t}',{t:left}):ppT('Premium rewards are here'))+'</p><div class="epShow">'+(E.preview||[]).slice(0,3).map((q,i)=>ppPrevTile(q,E,i)).join('')+'</div></div>'+
+   '<p class="epNgTx">'+((E.nudge&&E.nudge.line)||ppT('Unlock every premium reward, including tiers you already reached.'))+(pl?' <b>'+ppT(pl===1?'{n} premium reward is already waiting for you.':'{n} premium rewards are already waiting for you.',{n:pl})+'</b>':'')+'</p>'+
+   (pr?'<p class="epNgPr">'+ppT('One-time purchase for this event · {p}',{p:pr})+'</p>':'')+
+   '</div><div class="pbtns"><button data-spng="view">🚀 '+ppT('View Pass')+'</button><button class="alt" data-spng="later">'+ppT('Maybe later')+'</button></div>'}
 /* ===== /EVENT PASS LOGIC ===== */
 window.__spPass={SPP,ev:()=>ppEv(),events:PASS_EVENTS,skins:PASS_SKINS,prod:()=>ppProd(),state:()=>ppS(),tier:ppTier,colTier:ppColTier,claim:ppClaim,claimAll:ppClaimAll,last:()=>ppLast,give:ppGive,grant:ppGrant,revoke:ppRevoke,buy:ppBuy,left:ppLeft,render:()=>PASS.render(),skinOn:ppSkinOn,skinSet:ppSkinSet,skinPic:ppSkinPic,sum:ppSum};
+/* Premium nudge wiring (see ppNudgeDue above). Checked every 3 s, so it also appears when the phase flips to 'live' while the game is open. */
+const NG={t0:Date.now(),open:'',again:0};
+function ngOn(id){const e=$s(id);return !!e&&!e.classList.contains('hide')}
+function ngCalm(){try{const g=window.__game,S=g&&g.S;if(!window._ui||!S||document.hidden)return false;if(Date.now()-NG.t0<5000)return false;
+  if(ngOn('popup')||ngOn('adScr')||ngOn('tutOv')||$s('rateOv'))return false;if(!S.nameAsked||S.pending)return false;
+  if(typeof tutWanted==='function'&&tutWanted())return false;return true}catch(e){return false}}
+function ngShowing(){const b=$s('popBox');return ngOn('popup')&&!!(b&&b.querySelector('.epNg'))}
+function ngShow(){if(!ngCalm())return false;const id=ppNgId();
+  if(NG.open&&NG.open===id&&!ngShowing()&&NG.again<2&&spPh()==='live'&&ST&&!ppS().prem){NG.again++;try{window.__game.showPopup('spNudge',ppNudgeHTML())}catch(e){return false}return true} /* replaced by another popup before an answer: back once it is calm (this session only) */
+  if(!ppNudgeDue())return false;
+  if(ngOn('vSpace')&&tab==='pass'){ppNudgeMark('seen');return false} /* already looking at the pass */
+  try{ppPriceFetch()}catch(e){}ppNudgeMark('');NG.open=id;try{window.__game.showPopup('spNudge',ppNudgeHTML())}catch(e){return false}return true}
+function ngAnswer(how){ppNudgeMark(how);NG.open='';const g=window.__game;try{g.closePopup()}catch(e){}
+  if(how==='view'){try{g.setView('sppick')}catch(e){}if(window.__spOpen&&window.__spOpen()){showTab('pass');try{window.scrollTo(0,0)}catch(e){}}}
+  else{try{g.nextPopup()}catch(e){}}}
+document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('button[data-spng]');if(!b)return;ngAnswer(b.dataset.spng==='view'?'view':'later')});
+setInterval(()=>{try{ngShow()}catch(e){}},3000);
+window.__spNudge={due:ppNudgeDue,calm:ngCalm,tick:ngShow,html:ppNudgeHTML,answer:ngAnswer,showing:ngShowing,id:ppNgId};
 
 })();
 function cgpPrewarm(i){try{var c=cgpEnsure();if(!c||!c.unlocked||!c.un[i]||!window.EVR)return;var g=cgpGateFor(i);if(!g||g._warm)return;g._warm=1;var t=document.createElement('canvas');t.width=t.height=2;var x=t.getContext('2d');if(g.img)x.drawImage(g.img,0,0,2,2);if(g.bg)x.drawImage(g.bg,0,0,2,2)}catch(e){}}
@@ -7898,12 +8290,12 @@ window.__trainsDebug={give:function(n){load();T.rt+=n;save();render()},maxAll:fu
 })();
 </script>
 <script id="ia-banner-ads">
-/* Idle Airport banner ads (OTA test build)
+/* Idle Airport banner ads
  *
  * Real unit (Idle Airport Banner, app ~2618313023):
  *   IA_BANNER_REAL_AD_UNIT_ID = ca-app-pub-7661878228130734/3280928471
- * This test build keeps IA_BANNER_USE_TEST_ADS = true, so the Google
- * test banner ID is used and showBanner is called with isTesting: true.
+ * This production build sets IA_BANNER_USE_TEST_ADS = false, so the real
+ * banner ID is used and showBanner is called with isTesting: false.
  *
  * Native banners overlay the WebView. This module only calls
  * @capacitor-community/admob showBanner / hideBanner / resumeBanner /
@@ -7917,7 +8309,7 @@ window.__trainsDebug={give:function(n){load();T.rt+=n;save();render()},maxAll:fu
 
   var IA_BANNER_REAL_AD_UNIT_ID = 'ca-app-pub-7661878228130734/3280928471';
   var IA_BANNER_TEST_AD_UNIT_ID = 'ca-app-pub-3940256099942544/6300978111';
-  var IA_BANNER_USE_TEST_ADS = true;
+  var IA_BANNER_USE_TEST_ADS = false;
   var IA_BANNER_AD_UNIT_ID = IA_BANNER_USE_TEST_ADS ? IA_BANNER_TEST_AD_UNIT_ID : IA_BANNER_REAL_AD_UNIT_ID;
 
   var BANNER_H = 50;
